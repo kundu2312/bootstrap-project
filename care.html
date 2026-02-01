@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Guides | PetCompanion</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+ 
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header>
+<!-- ===================== NAVBAR (GLOBAL) ===================== -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container position-relative">
+
+    <a class="navbar-brand fw-bold" href="index.html">
+      <i class="bi bi-paw-fill text-warning"></i> PetCompanion
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto text-center text-lg-start">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="adopt.html">Adopt</a></li>
+        <li class="nav-item"><a class="nav-link active" href="care.html">Care Guides</a></li>
+        <li class="nav-item"><a class="nav-link" href="community.html">Community</a></li>
+
+        <!-- Mobile Contact -->
+        <li class="nav-item d-lg-none mt-3">
+          <a href="contact.html" class="btn btn-primary w-100">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Desktop Contact -->
+    <a href="contact.html" class="btn btn-primary contact-btn d-none d-lg-inline-block">
+      Contact Us
+    </a>
+
+  </div>
+</nav>
+</header>
+<main>
+<!-- =====================  PAGE HEADER ===================== -->
+<section class="page-header py-5 text-center care-header">
+  <div class="container">
+    <h1 class="fw-bold">Pet Care Guides</h1>
+    <p class="text-muted mt-2">
+      Simple, trusted guidance to help your pet live a happy and healthy life.
+    </p>
+  </div>
+</section>
+
+<!-- =====================  CARE CATEGORIES (ICONS ONLY) ===================== -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <div class="row g-4">
+
+      <div class="col-6 col-md-3">
+        <i class="bi bi-scissors fs-1 text-warning"></i>
+        <h6 class="mt-2">Grooming</h6>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <i class="bi bi-bowl-hot fs-1 text-success"></i>
+        <h6 class="mt-2">Nutrition</h6>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <i class="bi bi-award fs-1 text-primary"></i>
+        <h6 class="mt-2">Training</h6>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <i class="bi bi-heart-pulse fs-1 text-danger"></i>
+        <h6 class="mt-2">Health</h6>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =====================  GUIDE CARDS (MAIN IMAGE AREA) ===================== -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Grooming -->
+      <div class="col-12 col-md-4">
+        <div class="card guide-card h-100 shadow-sm">
+          <img src="./images/petbrush.png" class="card-img-top" alt="Brushing a dog">
+          <div class="card-body">
+            <h5 class="fw-bold">Grooming Basics</h5>
+            <p class="text-muted">
+              Learn how to brush, bathe, and maintain your pet's hygiene.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Nutrition -->
+      <div class="col-12 col-md-4">
+        <div class="card guide-card h-100 shadow-sm">
+          <img src="./images/peteating.png" class="card-img-top" alt="Pet eating food">
+          <div class="card-body">
+            <h5 class="fw-bold">Healthy Nutrition</h5>
+            <p class="text-muted">
+              Understand proper diets and feeding schedules.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Training -->
+      <div class="col-12 col-md-4">
+        <div class="card guide-card h-100 shadow-sm">
+          <img src="./images/support.png" class="card-img-top" alt="support img">
+          <div class="card-body">
+            <h5 class="fw-bold">Training & Behavior</h5>
+            <p class="text-muted">
+              Build trust and good habits through positive training.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMMUNITY CTA (NO IMAGE) ===================== -->
+<section class="py-5 bg-light text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Have Questions About Pet Care?</h2>
+    <p class="text-muted mb-4">
+      Join our community and connect with experienced pet parents and experts.
+    </p>
+    <a href="community.html" class="btn btn-primary btn-lg">
+      Join the Community
+    </a>
+  </div>
+</section>
+</main>
+<!-- ===================== FOOTER ===================== -->
+<footer class="bg-dark text-white text-center py-4">
+  <p class="mb-1">Pet Adoption & Care Companion</p>
+  <p class="small mb-0">© 2026 All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./js/min.js"></script>
+</body>
+</html>
